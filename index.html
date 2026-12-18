@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HallWise by GridMinds — a prototype for smarter, randomized examination seating and hall allocation.">
+  <title>HallWise by GridMinds | Smarter Exam Seating</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="HallWise home">
+    <span class="brand-mark">H</span>
+    <span>HallWise <small>by GridMinds</small></span>
+  </a>
+  <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#about">About</a><a href="#features">Features</a><a href="#workflow">How it works</a><a href="#preview">Preview</a>
+    <a class="nav-cta" href="https://hallwise-prototype-mbrs9ilnusfbc3fffhdpc8.streamlit.app/" target="_blank" rel="noopener">Open live demo ↗</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero section-wrap">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="eyebrow-dot"></span> EXAM SEATING ALLOCATION PROTOTYPE</div>
+      <h1>Smarter seating.<br><span>Smoother exams.</span></h1>
+      <p class="hero-text">HallWise is a prototype designed to make examination seating more organized through randomized student placement and branch-aware neighbour checks.</p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="https://hallwise-prototype-mbrs9ilnusfbc3fffhdpc8.streamlit.app/" target="_blank" rel="noopener">Explore the live prototype <span>↗</span></a>
+        <a class="button button-secondary" href="#about">Discover HallWise</a>
+      </div>
+      <div class="hero-note"><span class="check">✓</span> Built with Python · Presented by Team GridMinds</div>
+    </div>
+    <div class="hero-visual" aria-label="Illustration of a seating arrangement">
+      <div class="visual-top"><span>SEATING OVERVIEW</span><span class="status"><i></i> VALIDATED</span></div>
+      <div class="blackboard">FRONT OF HALL · BLACKBOARD</div>
+      <div class="seat-grid">
+        <div class="seat seat-me">ME</div><div class="seat seat-ece">ECE</div><div class="seat seat-cse">CSE</div>
+        <div class="seat seat-ece">ECE</div><div class="seat seat-me">ME</div><div class="seat seat-cse">CSE</div>
+        <div class="seat seat-cse">CSE</div><div class="seat seat-ece">ECE</div><div class="seat seat-me">ME</div>
+      </div>
+      <div class="legend"><span><i class="dot cse"></i>CSE</span><span><i class="dot ece"></i>ECE</span><span><i class="dot me"></i>ME</span></div>
+      <div class="visual-caption">Illustrative seating layout · sample data</div>
+    </div>
+  </section>
+
+  <section class="trust-strip">
+    <div><strong>Randomized</strong><span>Fresh arrangement each run</span></div>
+    <div><strong>Branch-aware</strong><span>Checks direct neighbours</span></div>
+    <div><strong>Hall-wise</strong><span>Organized seating outputs</span></div>
+  </section>
+
+  <section class="section section-wrap" id="about">
+    <div class="section-heading">
+      <div class="eyebrow">01 / ABOUT THE PROJECT</div>
+      <h2>A more organized approach<br>to exam seating.</h2>
+    </div>
+    <div class="about-content">
+      <p class="lead">Planning examination seating manually can take time, introduce small errors and make it harder to demonstrate that arrangements are fair.</p>
+      <p>HallWise explores a simple alternative: read student and hall details, shuffle the student list, then place students while checking the seats directly around each position. The result is a hall-wise seating plan that is easier to review and share.</p>
+      <div class="callout"><span class="callout-icon">✦</span><p><strong>Project goal</strong><br>Make exam seating random, quick to prepare and mindful of branch adjacency.</p></div>
+    </div>
+  </section>
+
+  <section class="section section-muted" id="features">
+    <div class="section-wrap">
+      <div class="section-heading centered">
+        <div class="eyebrow">02 / KEY CAPABILITIES</div>
+        <h2>Designed around the seating workflow.</h2>
+        <p>Core capabilities represented in the HallWise prototype.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon">↗</span><h3>Student data upload</h3><p>Load a department student list from a CSV containing roll number, name and branch.</p></article>
+        <article class="feature-card"><span class="feature-icon">▦</span><h3>Flexible hall setup</h3><p>Configure the number of examination halls, rows and seats available in each hall.</p></article>
+        <article class="feature-card"><span class="feature-icon">⤨</span><h3>Randomized allocation</h3><p>Shuffle the student list and place students hall by hall, row by row.</p></article>
+        <article class="feature-card"><span class="feature-icon">✓</span><h3>Neighbour validation</h3><p>Check front, back, left and right seats so directly adjacent students do not share a branch.</p></article>
+        <article class="feature-card"><span class="feature-icon">▤</span><h3>Hall-wise results</h3><p>Review allocation summaries, hall capacity, vacant seats and validation status.</p></article>
+        <article class="feature-card"><span class="feature-icon">⌕</span><h3>Student lookup</h3><p>Find an individual student's assigned hall and seat using their roll number.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-wrap" id="workflow">
+    <div class="section-heading">
+      <div class="eyebrow">03 / HOW IT WORKS</div>
+      <h2>From student list<br>to seating plan.</h2>
+      <p class="section-intro">The prototype follows a straightforward five-step process.</p>
+    </div>
+    <div class="steps">
+      <article><span>01</span><div><h3>Load the students</h3><p>Upload the department CSV with student names, roll numbers and branches.</p></div></article>
+      <article><span>02</span><div><h3>Configure the halls</h3><p>Set the number of halls and specify rows and seats per row.</p></div></article>
+      <article><span>03</span><div><h3>Shuffle the list</h3><p>Randomize the student order for the seating run.</p></div></article>
+      <article><span>04</span><div><h3>Place and validate</h3><p>Check neighbouring seats while assigning students to available positions.</p></div></article>
+      <article><span>05</span><div><h3>Review and export</h3><p>View the hall-wise seating plan, search for a student and download the results.</p></div></article>
+    </div>
+  </section>
+
+  <section class="section section-muted" id="preview">
+    <div class="section-wrap">
+      <div class="preview-heading">
+        <div><div class="eyebrow">04 / APPLICATION PREVIEW</div><h2>A look inside HallWise.</h2><p>Selected screens from the working Streamlit prototype.</p></div>
+        <a class="text-link" href="https://hallwise-prototype-mbrs9ilnusfbc3fffhdpc8.streamlit.app/" target="_blank" rel="noopener">Visit the application ↗</a>
+      </div>
+      <div class="gallery">
+        <button class="gallery-item large" data-full="assets/upload-students.webp" aria-label="View student upload screen"><img src="assets/upload-students.webp" alt="HallWise student CSV upload screen"><span>01 · Student upload</span></button>
+        <button class="gallery-item" data-full="assets/configure-halls.webp" aria-label="View hall configuration screen"><img src="assets/configure-halls.webp" alt="HallWise examination hall configuration screen"><span>02 · Hall configuration</span></button>
+        <button class="gallery-item" data-full="assets/allocation-results.webp" aria-label="View allocation results screen"><img src="assets/allocation-results.webp" alt="HallWise allocation summary and results"><span>03 · Allocation results</span></button>
+        <button class="gallery-item" data-full="assets/seating-map.webp" aria-label="View seating map screen"><img src="assets/seating-map.webp" alt="HallWise visual seating map with branch colours"><span>04 · Visual seating map</span></button>
+        <button class="gallery-item" data-full="assets/student-lookup.webp" aria-label="View student lookup screen"><img src="assets/student-lookup.webp" alt="HallWise student roll number lookup and download area"><span>05 · Student lookup</span></button>
+      </div>
+      <p class="gallery-hint">Select any screenshot to view it larger.</p>
+    </div>
+  </section>
+
+  <section class="section section-wrap tech-section">
+    <div><div class="eyebrow">05 / BUILT BY GRIDMINDS</div><h2>A prototype powered by Python.</h2><p>HallWise was developed as a first-year B.Tech class-level hackathon practice project by Team GridMinds.</p></div>
+    <div class="tech-list"><span>Python <small>Core allocation logic</small></span><span>Streamlit <small>Interactive application interface</small></span><span>AI-assisted workflow <small>Claude · ChatGPT</small></span><span>Canva <small>Visual design</small></span></div>
+  </section>
+
+  <section class="final-cta">
+    <div class="section-wrap cta-inner">
+      <div><div class="eyebrow">READY TO EXPLORE?</div><h2>See HallWise in action.</h2><p>Open the working prototype to explore the seating allocation workflow.</p></div>
+      <a class="button button-light" href="https://hallwise-prototype-mbrs9ilnusfbc3fffhdpc8.streamlit.app/" target="_blank" rel="noopener">Open HallWise Demo ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer section-wrap">
+  <a class="brand" href="#home"><span class="brand-mark">H</span><span>HallWise <small>by GridMinds</small></span></a>
+  <p>Smarter seating. Smoother exams.</p>
+  <span>© 2026 Team GridMinds · Prototype showcase</span>
+</footer>
+
+<div class="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" hidden>
+  <button class="lightbox-close" aria-label="Close image preview">×</button>
+  <img src="" alt="Expanded HallWise application screenshot">
+</div>
+<script src="script.js"></script>
+</body>
+</html>
